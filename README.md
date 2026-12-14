@@ -169,3 +169,25 @@ differences, and DDP runs unconstrained, so absolute times are pessimistic and
 only the relative ordering is meaningful.
 
 ![Timing](docs/timing.png)
+
+### Timing results (WSL, one machine, finite-difference derivatives)
+
+Open-loop, N = 100, best of 3:
+
+| Solver | Solve time |
+|---|---|
+| ALTRO | 3.9 ms |
+| DDP (unconstrained) | 9.0 ms |
+| FATROP | 21.1 ms |
+| PANOC | 32.2 ms |
+| IPOPT | 468.6 ms |
+
+Closed-loop, N = 40, time per control step (period 50 ms):
+
+| Solver | Average | Worst |
+|---|---|---|
+| SQP-RTI | 0.24 ms | 0.49 ms |
+| MPPI (K = 2000) | 16.2 ms | 20.5 ms |
+
+These are single-machine timings, so treat them as indicative. DDP runs
+without input limits, so its time is not directly comparable to the others.
