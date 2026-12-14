@@ -106,16 +106,16 @@ Open-loop problem, N = 100 (5 s), goal (10, 2):
 | IPOPT | 61 | 1503.6 | (10.686, 2.080, 0.242, 1.786) | 3.000 | 0.188 |
 | PANOC | 174 | 1503.6 | (10.686, 2.080, 0.242, 1.786) | 3.000 | 0.188 |
 | FATROP | 9 | 1503.5956 | (10.686, 2.080, 0.242, 1.786) | 3.000 | 0.188 |
-| ALTRO | - | - | plot matches the three above | - | - |
+| ALTRO | 4 outer | 1503.6 | (10.686, 2.080, 0.242, 1.786) | 3.000 | 0.188 |
 
 Closed-loop MPC problem, horizon N = 40 (2 s), 5 s simulation, goal (10, 2):
 
 | Solver | Behaviour |
 |---|---|
 | MPPI | Reaches about (10.2, 2.0). Speed peaks near 3.9 m/s, ends near 0.4. Steering is noisy early on (sampling). |
-| SQP-RTI | Reaches about (10.2, 2.0). Speed peaks near 4 m/s, ends near 0.5. Smooth steering, acceleration at the 3.0 limit for the first 0.45 s. |
+| SQP-RTI | Reaches about (10.2, 2.0). Speed peaks near 4 m/s, ends near 0.5. Smooth steering, acceleration at the 3.0 limit for the first 0.45 s. Final state (10.200, 1.974, 0.241, 0.461). Average 0.20 ms per control step, worst 0.33 ms. |
 
-DDP (unconstrained, different goal (8, 2)): see `docs/ddp_traj.png`.
+DDP (unconstrained, goal (8, 2), so its cost is not comparable to the table above): cost 987.075, final state (8.883, 2.080, 0.298, 1.722). See `docs/ddp_traj.png`.
 
 Plots are in `docs/`.
 
