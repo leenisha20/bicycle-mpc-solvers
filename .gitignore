@@ -68,3 +68,4 @@ Testing/
 .cache/
 test_model
 run_ddp
+ddp_traj.csv

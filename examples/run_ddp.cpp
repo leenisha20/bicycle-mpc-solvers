@@ -9,9 +9,9 @@ int main() {
     BicycleModel model;
     const int N = 100;
 
-    Mat4 Q  = Eigen::Vector4d(1.0, 1.0, 0.1, 0.1).asDiagonal();
-    Mat2 R  = Eigen::Vector2d(0.1, 1.0).asDiagonal();
-    Mat4 Qf = Eigen::Vector4d(100.0, 100.0, 10.0, 10.0).asDiagonal();
+    Mat4 Q  = Eigen::Vector4d(1.0, 1.0, 1.0, 5.0).asDiagonal();
+    Mat2 R  = Eigen::Vector2d(1.0, 50.0).asDiagonal();
+    Mat4 Qf = Eigen::Vector4d(100.0, 100.0, 50.0, 100.0).asDiagonal();
 
     Vec4 x0(0.0, 0.0, 0.0, 2.0);
     Vec4 xref(8.0, 2.0, 0.0, 2.0);
