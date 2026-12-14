@@ -69,3 +69,5 @@ Testing/
 test_model
 run_ddp
 ddp_traj.csv
+run_mppi
+mppi_traj.csv
