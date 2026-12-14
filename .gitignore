@@ -67,3 +67,4 @@ vcpkg_installed/
 Testing/
 .cache/
 test_model
+run_ddp
