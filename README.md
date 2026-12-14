@@ -158,3 +158,14 @@ Plot a result (needs Python with pandas and matplotlib):
 ## License
 
 MIT
+
+## Computation time
+
+`examples/benchmark.cpp` times every solver on the same problem. Open-loop
+solvers (DDP, IPOPT, PANOC, ALTRO, FATROP) are timed over the full N = 100 solve
+(best of 3). Closed-loop solvers (MPPI, SQP-RTI) are timed per control step with
+N = 40, which must stay under the 50 ms control period. All derivatives are finite
+differences, and DDP runs unconstrained, so absolute times are pessimistic and
+only the relative ordering is meaningful.
+
+![Timing](docs/timing.png)
