@@ -71,3 +71,5 @@ run_ddp
 ddp_traj.csv
 run_mppi
 mppi_traj.csv
+run_ipopt
+ipopt_traj.csv
