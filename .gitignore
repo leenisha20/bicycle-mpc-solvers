@@ -73,3 +73,5 @@ run_mppi
 mppi_traj.csv
 run_ipopt
 ipopt_traj.csv
+run_panoc
+panoc_traj.csv
